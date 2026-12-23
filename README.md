@@ -1,5 +1,11 @@
 # Better Bite Orlando
 
+<p align="center">
+  <img src="./frontend/images/homefeature.png" 
+       alt="Better Bite Orlando Website Preview" 
+       width="800">
+</p>
+
 ## About the Project
 
 Better Bite Orlando is a web application developed for Valencia College's CEN 4910C Software Development Capstone course.
